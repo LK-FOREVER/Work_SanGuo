@@ -1,0 +1,11 @@
+{
+  "name": "custom-build-plugin",
+  "version": "1.0.0",
+  "description": "Post-build obfuscation plugin",
+  "main": "./src/build.js",
+  "contributions": {
+    "builder": {
+      "hooks": "./src/build.js"
+    }
+  }
+}

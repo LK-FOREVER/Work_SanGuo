@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "async": "^3.2.6",
+    "dayjs": "^1.11.12",
+    "decimal.js": "^10.4.3",
+    "jszip": "^3.10.1",
+    "lodash": "^4.17.21",
+    "protobufjs": "^7.2.5"
+  },
+  "creator": {
+    "version": "3.8.5"
+  },
+  "uuid": "608bd4ed-01cd-48be-8add-7301ae32eff7",
+  "devDependencies": {
+    "@types/lodash": "^4.17.1"
+  }
+}

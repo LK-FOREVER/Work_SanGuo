@@ -1,0 +1,24 @@
+{
+  "__version__": "1.0.6",
+  "layer": [
+    {
+      "name": "ui",
+      "value": 1
+    },
+    {
+      "name": "other",
+      "value": 2
+    },
+    {
+      "name": "world",
+      "value": 4
+    }
+  ],
+  "general": {
+    "designResolution": {
+      "width": 2400,
+      "height": 1080
+    }
+  },
+  "custom_joint_texture_layouts": []
+}
